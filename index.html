@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITLA - Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">ITLA</a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Inicio</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Sobre Nosotros</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="quienessomos.html">Quiénes Somos</a></li> 
+            <li><a class="dropdown-item" href="historia.html">Historia</a></li> 
+            <li><a class="dropdown-item" href="rectoria.html">Rectoría</a></li> 
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Académica</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="ofertaacad.html">Oferta Académica</a></li> 
+            <li><a class="dropdown-item" href="gestiondoc.html">Gestión Docente</a></li> 
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Institucional</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="cafedigital.html">Café Digital</a></li> 
+            <li><a class="dropdown-item" href="calidadgestion.html">Calidad de Gestión</a></li> 
+            <li><a class="dropdown-item" href="transparencia.html">Transparencia</a></li> 
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">Contacto</a> 
+        </li>
+      </ul>
+
+      <form class="d-flex ms-lg-3" role="search">
+        <div class="input-group">
+          <input class="form-control form-control-sm border-secondary bg-dark text-white rounded-start-pill px-3" type="search" placeholder="Buscar..." aria-label="Search">
+          <button class="btn btn-outline-primary btn-sm rounded-end-pill px-3" type="submit">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div id="itlaHeroCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#itlaHeroCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+    <button type="button" data-bs-target="#itlaHeroCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#itlaHeroCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="5000">
+      <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=1920&h=650&auto=format&fit=crop" class="d-block w-100" alt="Plataforma ITLA Academy">
+      <div class="carousel-caption d-none d-md-block text-start bg-dark bg-opacity-25 p-5 rounded-4 shadow-lg mb-5">
+        <h2 class="display-3 fw-bold text-white mb-2">ITLA Academy</h2>
+        <h3 class="h1 fw-light text-white mb-4">La nueva plataforma de formación continua del ITLA</h3>
+        <p class="fs-4 text-white-50 mb-4">Más de 200 programas especializados para el desarrollo de la República Dominicana.</p>
+        <a href="https://itlaacademy.itla.edu.do" class="btn btn-primary btn-lg px-5 fw-bold rounded-pill text-uppercase">Conoce más aquí</a>
+      </div>
+    </div>
+
+    <div class="carousel-item" data-bs-interval="5000">
+      <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=1920&h=650&auto=format&fit=crop" class="d-block w-100" alt="Estudiantes de Ingeniería">
+      <div class="carousel-caption d-none d-md-block text-start bg-dark bg-opacity-25 p-5 rounded-4 shadow-lg mb-5">
+        <h2 class="display-3 fw-bold text-white mb-2">Excelencia Académica</h2>
+        <h3 class="h1 fw-light text-white mb-4">¡Tu futuro profesional empieza aquí!</h3>
+        <p class="fs-4 text-white-50 mb-4">Formamos los líderes que impulsan la innovación tecnológica en el país.</p>
+        <a href="oferta.html" class="btn btn-primary btn-lg px-5 fw-bold rounded-pill text-uppercase">Explorar Carreras</a>
+      </div>
+    </div>
+
+    <div class="carousel-item" data-bs-interval="5000">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1920&h=650&auto=format&fit=crop" class="d-block w-100" alt="Campus ITLA">
+      <div class="carousel-caption d-none d-md-block text-start bg-dark bg-opacity-25 p-5 rounded-4 shadow-lg mb-5">
+        <h2 class="display-3 fw-bold text-white mb-2">Admisiones Abiertas</h2>
+        <h3 class="h1 fw-light text-white mb-4">Sé parte de la comunidad ITLA</h3>
+        <p class="fs-4 text-white-50 mb-4">Asegura tu cupo en la institución técnica superior más prestigiosa.</p>
+        <a href="contacto.html" class="btn btn-primary btn-lg px-5 fw-bold rounded-pill text-uppercase">Aplicar Ahora</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#itlaHeroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#itlaHeroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Siguiente</span>
+  </button>
+</div>
+
+<section class="container my-5">
+  <div class="row g-4 text-center justify-content-center">
+    
+    <div class="col-6 col-md-4 col-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none transition-base">
+          <i class="bi bi-display fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">Plataforma Virtual</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-chat-left-dots fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">Escuela de Idiomas</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-shield-check fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">ITLA Test Center</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-music-note-beamed fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">Deportes y Cultura</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-geo-fill fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">Recintos</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-journal-code fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">ITLACADEMY</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mt-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-airplane fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">Internacional</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mt-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-lightning-charge fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">Extensión</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mt-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-people fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">Egresados</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mt-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-layers fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">Protoscaner</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mt-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-cpu fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">Innovación</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mt-lg-2">
+      <div class="card h-100 border-primary border-opacity-10 shadow-sm rounded-4 overflow-hidden position-relative">
+        <a href="#" class="btn btn-light btn-lg border-0 h-100 w-100 py-4 d-flex flex-column align-items-center stretched-link text-decoration-none">
+          <i class="bi bi-mortarboard fs-1 mb-2"></i>
+          <span class="fw-bold small text-uppercase">Graduación</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="position-relative text-center text-white mb-5">
+  <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1920&h=400&auto=format&fit=crop" class="w-100 img-fluid" style="filter: brightness(0.7); object-fit: cover; height: 300px;" alt="Banner ITLA">
+  <div class="position-absolute top-50 start-50 translate-middle w-100">
+    <h2 class="display-5 fw-bold mb-4">¡Tu futuro profesional empieza aquí!</h2>
+    <a href="#" class="btn btn-danger btn-lg px-5 rounded-pill fw-bold border-2 shadow">INSCRÍBETE</a>
+  </div>
+</section>
+
+<section class="container my-5">
+  <div class="d-flex align-items-center mb-4">
+    <div class="bg-primary p-2 me-3 rounded">
+      <i class="fs-4 text-white">🎓</i>
+    </div>
+    <h4 class="fw-bold mb-0" style="color: #003366;">Nuevas Carreras</h4>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card border-0 rounded-4 overflow-hidden shadow-sm position-relative text-white group" 
+           style="cursor: pointer;"
+           onmouseover="this.querySelector('.overlay').style.opacity='1'; this.querySelector('img').style.transform='scale(1.1)';" 
+           onmouseout="this.querySelector('.overlay').style.opacity='0'; this.querySelector('img').style.transform='scale(1)';">
+        <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?q=80&w=600&h=400&auto=format&fit=crop" class="card-img w-100" style="transition: transform .5s ease;" alt="Simulaciones">
+        <div class="card-img-overlay d-flex flex-column justify-content-end p-4" style="background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+          <h5 class="card-title fw-bold">Simulaciones interactivas y videojuegos</h5>
+          <div class="overlay w-100 text-center" style="opacity: 0; transition: opacity .3s ease;">
+            <button class="btn btn-outline-light rounded-pill px-4 mt-2">Ver Detalle</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-0 rounded-4 overflow-hidden shadow-sm position-relative text-white" 
+           style="cursor: pointer;"
+           onmouseover="this.querySelector('.overlay').style.opacity='1'; this.querySelector('img').style.transform='scale(1.1)';" 
+           onmouseout="this.querySelector('.overlay').style.opacity='0'; this.querySelector('img').style.transform='scale(1)';">
+        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=600&h=400&auto=format&fit=crop" class="card-img w-100" style="transition: transform .5s ease;" alt="Telecomunicaciones">
+        <div class="card-img-overlay d-flex flex-column justify-content-end p-4" style="background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+          <h5 class="card-title fw-bold">Telecomunicaciones</h5>
+          <div class="overlay w-100 text-center" style="opacity: 0; transition: opacity .3s ease;">
+            <button class="btn btn-outline-light rounded-pill px-4 mt-2">Ver Detalle</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-0 rounded-4 overflow-hidden shadow-sm position-relative text-white" 
+           style="cursor: pointer;"
+           onmouseover="this.querySelector('.overlay').style.opacity='1'; this.querySelector('img').style.transform='scale(1.1)';" 
+           onmouseout="this.querySelector('.overlay').style.opacity='0'; this.querySelector('img').style.transform='scale(1)';">
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=600&h=400&auto=format&fit=crop" class="card-img w-100" style="transition: transform .5s ease;" alt="IA">
+        <div class="card-img-overlay d-flex flex-column justify-content-end p-4" style="background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+          <h5 class="card-title fw-bold">Inteligencia Artificial</h5>
+          <div class="overlay w-100 text-center" style="opacity: 0; transition: opacity .3s ease;">
+            <button class="btn btn-outline-light rounded-pill px-4 mt-2">Ver Detalle</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center mt-5">
+    <button class="btn btn-outline-primary rounded-pill px-5 fw-bold">+ CARRERAS</button>
+  </div>
+</section>
+
+<section class="container my-5 py-5">
+  <div class="d-flex align-items-center mb-5 border-bottom pb-3">
+    <div class="bg-primary p-2 me-3 rounded shadow-sm">
+      <i class="fs-4 text-white">📰</i>
+    </div>
+    <h3 class="fw-bold mb-0 text-dark">Últimas Novedades</h3>
+  </div>
+
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 border rounded-4 shadow-sm overflow-hidden" 
+           style="transition: transform .3s ease, shadow .3s ease; cursor: pointer;"
+           onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 1rem 3rem rgba(0,0,0,.1)';"
+           onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 .125rem .25rem rgba(0,0,0,.075)';">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=600&h=400&auto=format&fit=crop" class="card-img-top w-100" style="object-fit: cover; height: 200px;" alt="Twitch Workshop">
+        <div class="card-body p-4">
+          <p class="text-primary small fw-bold mb-1">abril 20, 2026</p>
+          <h5 class="card-title fw-bold text-dark mb-3">Twitch llega al ITLA con workshop exclusivo para impulsar el talento digital joven</h5>
+          <p class="card-text text-secondary small mb-0">Santo Domingo. – La plataforma global Twitch, líder mundial en transmisiones en vivo y comunidad digital de creadores, realizó un workshop exclusivo en el [...]</p>
+        </div>
+        <div class="card-footer bg-white border-0 p-4 pt-0 text-center">
+          <a href="#" class="btn btn-outline-primary rounded-pill px-4 btn-sm fw-bold">LEER MÁS</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 border rounded-4 shadow-sm overflow-hidden" 
+           style="transition: transform .3s ease, shadow .3s ease; cursor: pointer;"
+           onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 1rem 3rem rgba(0,0,0,.1)';"
+           onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 .125rem .25rem rgba(0,0,0,.075)';">
+        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=600&h=400&auto=format&fit=crop" class="card-img-top w-100" style="object-fit: cover; height: 200px;" alt="Reunión ITLA MIVED">
+        <div class="card-body p-4">
+          <p class="text-primary small fw-bold mb-1">abril 17, 2026</p>
+          <h5 class="card-title fw-bold text-dark mb-3">ITLA y MIVED avanzan en proyectos de expansión y fortalecimiento de infraestructura institucional</h5>
+          <p class="card-text text-secondary small mb-0">Santo Domingo. – El rector del Instituto Tecnológico de Las Américas (ITLA), Jimmy Rosario, recibió una delegación del Ministerio de la Vivienda y Edificaciones [...]</p>
+        </div>
+        <div class="card-footer bg-white border-0 p-4 pt-0 text-center">
+          <a href="#" class="btn btn-outline-primary rounded-pill px-4 btn-sm fw-bold">LEER MÁS</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 border rounded-4 shadow-sm overflow-hidden" 
+           style="transition: transform .3s ease, shadow .3s ease; cursor: pointer;"
+           onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 1rem 3rem rgba(0,0,0,.1)';"
+           onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 .125rem .25rem rgba(0,0,0,.075)';">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=600&h=400&auto=format&fit=crop" class="card-img-top w-100" style="object-fit: cover; height: 200px;" alt="Estudiantes ITLA Reconocimiento">
+        <div class="card-body p-4">
+          <p class="text-primary small fw-bold mb-1">abril 15, 2026</p>
+          <h5 class="card-title fw-bold text-dark mb-3">Estudiantes del ITLA son reconocidos tras histórica participación en competencia de la NASA</h5>
+          <p class="card-text text-secondary small mb-0">Santo Domingo.- El Instituto Tecnológico de Las Américas (ITLA) celebró un acto de reconocimiento en honor a los estudiantes, docentes y colaboradores que [...]</p>
+        </div>
+        <div class="card-footer bg-white border-0 p-4 pt-0 text-center">
+          <a href="#" class="btn btn-outline-primary rounded-pill px-4 btn-sm fw-bold">LEER MÁS</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center mt-5">
+    <a href="#" class="btn btn-outline-primary rounded-pill px-5 fw-bold btn-lg">MÁS NOVEDADES</a>
+  </div>
+</section>
+
+<section class="py-5" style="background: linear-gradient(135deg, #002b5c 0%, #004a99 100%); color: white;">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-7">
+        <h2 class="display-5 fw-bold mb-3">Carta Compromiso al Ciudadano</h2>
+        <p class="lead mb-4">Consulta nuestros compromisos de calidad y los estándares de servicios que ofrecemos a toda nuestra comunidad.</p>
+        <a href="#" class="btn btn-outline-light btn-lg px-5 rounded-pill fw-bold" 
+           onmouseover="this.style.backgroundColor='white'; this.style.color='#002b5c'" 
+           onmouseout="this.style.backgroundColor='transparent'; this.style.color='white'">
+           VER CARTA
+        </a>
+      </div>
+      <div class="col-md-5 mt-4 mt-md-0 text-center">
+        <img src="https://images.unsplash.com/photo-1586281380117-5a60ae2050cc?q=80&w=400&h=300&auto=format&fit=crop" class="img-fluid rounded-3 shadow-lg" alt="Documento Carta Compromiso">
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <h1 class="fw-bold text-primary mb-3">ITLA</h1>
+        <h6 class="text-uppercase fw-bold mb-3">Conócenos</h6>
+        <p class="small text-secondary" style="text-align: justify;">
+          El Instituto Tecnológico de Las Américas (ITLA) es una institución educativa de nivel técnico superior, dedicada a la formación de profesionales en áreas de alta tecnología.
+        </p>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h6 class="text-uppercase fw-bold mb-3">Contáctanos</h6>
+        <ul class="list-unstyled small text-secondary">
+          <li class="mb-2">📞 Tel: (809) 738-4852</li>
+          <li class="mb-2">📠 Fax: (809) 793-2557</li>
+          <li class="mb-2">📧 info@itla.edu.do</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h6 class="text-uppercase fw-bold mb-3">Búscanos</h6>
+        <p class="small text-secondary mb-2">Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica, Prov. Santo Domingo.</p>
+        <div class="rounded overflow-hidden" style="height: 100px; background: #333;">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=300&h=100&auto=format&fit=crop" class="w-100 h-100" style="opacity: 0.5; object-fit: cover;" alt="Mapa">
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h6 class="text-uppercase fw-bold mb-3">Infórmate</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="#" class="text-secondary text-decoration-none hover-link">Términos de Uso</a></li>
+          <li class="mb-2"><a href="#" class="text-secondary text-decoration-none hover-link">Políticas de Privacidad</a></li>
+          <li class="mb-2"><a href="#" class="text-secondary text-decoration-none hover-link">Preguntas Frecuentes</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row mt-5 pt-4 border-top border-secondary justify-content-center text-center">
+      <div class="col-12 mb-3">
+        <p class="small text-uppercase fw-bold text-secondary">Certificaciones de Calidad</p>
+      </div>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <div class="bg-secondary bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width: 50px; height: 50px; font-size: 0.8rem; border: 1px solid #555;">A2</div>
+        <div class="bg-secondary bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width: 50px; height: 50px; font-size: 0.8rem; border: 1px solid #555;">A3</div>
+        <div class="bg-secondary bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width: 50px; height: 50px; font-size: 0.8rem; border: 1px solid #555;">A4</div>
+        <div class="bg-secondary bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width: 50px; height: 50px; font-size: 0.8rem; border: 1px solid #555;">E1</div>
+        <div class="bg-secondary bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width: 50px; height: 50px; font-size: 0.8rem; border: 1px solid #555;">A5</div>
+        <div class="bg-secondary bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width: 50px; height: 50px; font-size: 0.8rem; border: 1px solid #555;">A6</div>
+      </div>
+    </div>
+
+    <div class="row mt-4 pt-3 text-center border-top border-secondary">
+      <div class="col-md-6 text-md-start">
+        <p class="small text-secondary mb-0">&copy; 2026 Todos los Derechos Reservados. Rediseño por Elisabet Soriano</p>
+      </div>
+      <div class="col-md-6 text-md-end mt-2 mt-md-0">
+        <a href="#" class="text-secondary me-3"><i class="fs-5">𝕏</i></a>
+        <a href="#" class="text-secondary me-3"><i class="fs-5">f</i></a>
+        <a href="#" class="text-secondary"><i class="fs-5">📸</i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
